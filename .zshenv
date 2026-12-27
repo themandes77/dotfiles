@@ -50,3 +50,4 @@ unset SSH_ASKPASS
 export MANPAGER="less -R --use-color -Dd+r -Du+b"
 
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+. "$HOME/.cargo/env"
